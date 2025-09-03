@@ -1,4 +1,4 @@
-using App.UI.Main;
+
 using Cysharp.Threading.Tasks;
 using HEDev.AssetBundles;
 using HEDev.UI.Layer;
@@ -6,7 +6,6 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using App.UI.HtmlFunction;
 using PushFunction;
-using App.UI.Loading;
 
 namespace App.LoadingFunction
 {
@@ -15,7 +14,7 @@ namespace App.LoadingFunction
         [SerializeField] private string _assetBundleCode;
         [SerializeField] private string _enterSceneName;
 
-        private LoadingLayer _loadingLayer;
+        private LoginPanel _loadingLayer;
 
         private void Start()
         {
@@ -52,7 +51,7 @@ namespace App.LoadingFunction
 
             _loadingLayer = LayerManager.Instance.LoadContent(
                 LayerTag.Main,
-                "ui/loading/LoadingLayer") as LoadingLayer;
+                "ui/loading/LoadingLayer") as LoginPanel;
             ApplicationLoader.StartLoading(FinishLoading);
         }
 
@@ -60,16 +59,17 @@ namespace App.LoadingFunction
         {
             await SceneManager.LoadSceneAsync(_enterSceneName);
 
-            UserDataManger.Instance.AddCoinCount(4000);
-
+            //等待修复
+            //UserDataManger.Instance.AddCoinCount(4000);
+            //---------
             HtmlViewManager.Instance.OnLoginFailed += (_) =>
             {
-                //MainLayer.Create();
-                if (UserDataManger.Instance.CheckHasAccount())
-                    MainLayer.Create();
-                else
-                    _loadingLayer?.ShowLogin();
-                //LayerManager.Instance.GetLayerController((int)LayerTag.Loading)?.CloseAll();
+                //等待修复
+                // if (UserDataManger.Instance.CheckHasAccount())
+                //     MainLayer.Create();
+                // else
+                //     _loadingLayer?.ShowLogin();
+                //---------
             };
             if (HtmlViewManager.Instance.Logining)
             {

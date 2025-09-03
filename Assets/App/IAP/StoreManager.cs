@@ -19,8 +19,9 @@ namespace App.IAP
             if (result)
             {
                 var config = IAPManager.GetStoreConfig(product.definition.id);
-                UserDataManger.Instance.AddCoinCount(config.DiamondCount);
-                // LocalDataManager.Instance.AddGoldCount(config.DiamondCount);
+                //等待修复
+                //UserDataManger.Instance.AddCoinCount(config.DiamondCount);
+                //--------
                 HtmlViewManager.Instance.ApplyPay(product);
                 CommonMessageTip.Create("Purchase Success");
             }
