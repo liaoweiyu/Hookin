@@ -1,0 +1,10 @@
+#唯一id,名称,产品Id(google唯一),产品Id(apple唯一),product_type,价格,获得钻石数
+%id,name,google_productId,apple_productId,product_type,us_dollor,diamond_count
+$[id:unique][id:type:int],[name:type:string],[google_productId:type:string],[apple_productId:type:string],[product_type:type:int],[us_dollor:type:float],[diamond_count:type:int]
+1,1,com.heily.iap.099,com.heily.iap.099,0,0.99,100
+2,2,com.heily.iap.199,com.heily.iap.199,0,1.99,300
+3,3,com.heily.iap.499,com.heily.iap.499,0,4.99,800
+4,4,com.heily.iap.999,com.heily.iap.999,0,9.99,1500
+5,5,com.heily.iap.1999,com.heily.iap.1999,0,19.99,2200
+6,6,com.heily.iap.4999,com.heily.iap.4999,0,49.99,7888
+7,7,com.heily.iap.9999,com.heily.iap.9999,0,99.99,12888

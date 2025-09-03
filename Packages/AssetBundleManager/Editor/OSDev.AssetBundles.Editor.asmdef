@@ -1,0 +1,20 @@
+{
+    "name": "HEDev.AssetBundles.Editor",
+    "rootNamespace": "",
+    "references": [
+        "LitJson",
+        "HEDev.AssetBundles",
+        "HEDev.Singleton"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
