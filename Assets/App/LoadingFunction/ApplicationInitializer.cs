@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using App.UI.HtmlFunction;
 using PushFunction;
+using UI.Login;
 
 namespace App.LoadingFunction
 {
